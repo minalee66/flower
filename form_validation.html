@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .error {
+            color: red;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Register Form</h2>
+    <form id="myForm">
+        Name: <input type="text" id="name">
+        <p id="nameError" class="error"></p><br>
+        Email: <input type="email" id="email">
+        <p id="emailError" class="error"></p>
+        Password: <input type="password" id="password">
+        <p id="passError" class="error"></p>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        $(function () {
+            $("#myForm").submit(function (e) {
+                e.preventDefault();
+
+                var name = $("#name").val()
+                var email = $("#email").val()
+                var password = $("#password").val()
+
+                var valid = true;
+
+                if (name == "") {
+                    $("#nameError").text("Name is required")
+                    valid = false;
+                }
+                else {
+                    $("#nameError").text("")
+                }
+                if (email == "") {
+                    $("#emailError").text("Email is required")
+                    valid = false;
+                }
+                else {
+                    $("#emailError").text("")
+                }
+                if (password == "") {
+                    $("#passError").text("Password is required")
+                    valid = false;
+                }
+                else {
+                    $("#passError").text("")
+                }
+
+                if(valid){
+                    alert("form submitted successfylly!")
+                }
+            })
+        })
+    </script>
+</body>
+
+</html>

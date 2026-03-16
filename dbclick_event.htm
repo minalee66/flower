@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Double Click Event</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+<body>
+    <p id="box">JQuery Double Click - Event</p>
+    <button id="btn">dbclick</button>
+    <h2 id="text">Double Click Me</h2>
+    <script>
+        $(function(){
+            $("#btn").dblclick(function(){
+                $("#box").css("color","blue")
+            })
+
+            $("#text").dblclick(function(){
+                $(this).css("color","green")
+            })
+        })
+    </script>
+</body>
+</html>

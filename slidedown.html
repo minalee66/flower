@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<button id="btn">Open menu</button>
+
+<div id="menu" style="display: none; background: purple; padding: 20px;">
+    Menu Item 1 <br>
+    Menu Item 2 <br>
+    Menu Item 3 <br>
+    Menu Item 4 <br>
+</div>
+
+    <script>
+        $(function(){
+            $("#btn").click(function(){
+                $("#menu").slideDown();
+            })
+        })
+    </script>
+
+</body>

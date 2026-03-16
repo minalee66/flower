@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Change</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+    <h1>Hello Button</h1>
+
+    <p class="para">Paragraph 1</p>
+    <p class="para">Paragraph 2</p>
+    <p class="para">Paragraph 3</p>
+
+    <button id="btn">Change Style</button>
+
+    <script>
+        $(function () {
+            // $("#btn").click(function () {
+            //     $("#title").css("color", "red");
+            //     $(".para").css("color", "blue");
+            // })
+
+            // $("#btn").click(() => {
+            //     $("#title").css("color", "red");
+            //     $(".para").css("color", "blue");
+            // })
+
+            function updateStyle(){
+                $("#title").css("color", "red");
+                $(".para").css("color", "blue");
+            }
+            $("#btn").click(updateStyle);
+
+        });
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body{
+            margin: 20px;
+            padding: 20px;
+        }
+
+        img{
+            height: 300px;
+            width: 300px;
+            background-size: cover;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="gallery">
+        <img
+            src="https://www.bing.com/ck/a?!&&p=13f79da68fa8a42028b793daebd6c42d7a18501b6e9754fb92c2094b784f0f12JmltdHM9MTc3MzM2MDAwMA&ptn=3&ver=2&hsh=4&fclid=2710eacf-f63e-6413-39a8-fc22f74165e6&u=a1L2ltYWdlcy9zZWFyY2g_cT1pbWFnZXMmaWQ9MUU3ODY3N0RCMTdENDhBMTUwMDEyRjcwQjM2NUVCOEIzRDM2QzE4NCZGT1JNPUlRRlJCQQ">
+        <img
+            src="https://www.bing.com/ck/a?!&&p=11e017c5d1d2639592edf9a525132dd9246523c1870f585b25906a510a7fc9fcJmltdHM9MTc3MzM2MDAwMA&ptn=3&ver=2&hsh=4&fclid=2710eacf-f63e-6413-39a8-fc22f74165e6&u=a1L2ltYWdlcy9zZWFyY2g_cT1pbWFnZXMmaWQ9NUJERDdBMkQ5Nzk3NDkyNkQzMUQ3QTAyNzc0NkFEQzJFRTZDQjY0NCZGT1JNPUlRRlJCQQ">
+        <img
+            src="https://www.bing.com/ck/a?!&&p=9951e55648490bed74f7571fc5fc21896734051f76bd80092020541f63cf6adbJmltdHM9MTc3MzM2MDAwMA&ptn=3&ver=2&hsh=4&fclid=2710eacf-f63e-6413-39a8-fc22f74165e6&u=a1L2ltYWdlcy9zZWFyY2g_cT1pbWFnZXMmaWQ9N0E0MjMwMzAxRTI1NkM4NDkyQzVEQzhEQkU0MkNCNDc0RkY0RTM2QSZGT1JNPUlRRlJCQQ">
+        <img
+            src="https://www.bing.com/ck/a?!&&p=1700a7167d920736ed02f1d9616f2c706c0be766516693c1cc6d151366969271JmltdHM9MTc3MzM2MDAwMA&ptn=3&ver=2&hsh=4&fclid=2710eacf-f63e-6413-39a8-fc22f74165e6&u=a1L2ltYWdlcy9zZWFyY2g_cT1pbWFnZXMmaWQ9MjY0Q0IzRTlCMzE0OERGOTUwNjkyREQ2NjdEQjc3RTExNzE2NURCNSZGT1JNPUlRRlJCQQ">
+        <img
+            src="https://www.bing.com/ck/a?!&&p=a7ace39ff158577906cc83f47712d831646b6696075e94ceedad47202c66e308JmltdHM9MTc3MzM2MDAwMA&ptn=3&ver=2&hsh=4&fclid=2710eacf-f63e-6413-39a8-fc22f74165e6&u=a1L2ltYWdlcy9zZWFyY2g_cT1pbWFnZXMmaWQ9QkM2NDcwQzYwQjdBODYxNURBNzE1NUI1MzlDNEExMjIyNzVERjY0OSZGT1JNPUlRRlJCQQ">
+    </div>
+
+    <script>
+        $(function(){
+            $("#gallery img").click(function(){
+                var Image = $(this).attr("src")
+                Image = Image.replace("100/70", "400/250")
+                $("#mainImage").fadeOut(300,function(){
+                    $("#mainImage").attr("src",Image);
+                    $("#mainImage").fadeIn(300)
+                })
+            })
+        })
+    </script>
+</body>
+
+
+</html>

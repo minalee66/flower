@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        ul {
+            background-color: palevioletred;
+            height: 110px;
+            width: 100px;
+            padding: 30px;
+            margin: 50px;
+        }
+
+        button {
+            margin-left: 55px;
+            padding: 5px;
+            margin-top: 50px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <button id="showbtn">Show</button>
+    <button id="hidebtn">Hide</button>
+    <ul id="product">
+        <li>Product 1</li>
+        <li>Product 2</li>
+        <li>Product 3</li>
+        <li>Product 4</li>
+        <li>Product 5</li>
+        <li>Product 6</li>
+    </ul>
+
+
+
+
+    <script>
+        $(function () {
+            $("#showbtn").click(function () {
+                $("#product").show()
+            })
+            $("#hidebtn").click(function () {
+                $("#product").hide()
+            })
+        })
+    </script>
+
+</body>
+
+</html>

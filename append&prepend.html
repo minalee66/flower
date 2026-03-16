@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+    <ul id="list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+
+    <button id="btn">Add Item</button>
+
+    <script>
+        $(function () {
+            $("#btn").click(function () {
+                $("#list").append("<li>new item </li>")
+                $("#list").prepend("<li> first item </li>")
+            })
+        })
+    </script>
+</body>
+
+</html>

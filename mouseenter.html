@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouseenter-event</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+<body>
+    <div id="box" style="width: 200px; height: 200px; background-color: grey;">
+
+    </div>
+
+    <script>
+        $(function(){
+            $("#box").mouseenter(function(){
+                $(this).css("background","orange")
+            })
+        })
+    </script>
+</body>
+</html>
